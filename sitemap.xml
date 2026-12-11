@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- NOTE: Replace example.com with your actual domain (or GitHub Pages URL). -->
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/philosophy/</loc></url>
-  <url><loc>https://example.com/columns/</loc></url>
-  <url><loc>https://example.com/members/</loc></url>
-  <url><loc>https://example.com/products/</loc></url>
-  <url><loc>https://example.com/contact/</loc></url>
+  <url><loc>https://thoulab.jp/</loc></url>
+  <url><loc>https://thoulab.jp/philosophy/</loc></url>
+  <url><loc>https://thoulab.jp/news/</loc></url>
+  <url><loc>https://thoulab.jp/members/</loc></url>
+  <url><loc>https://thoulab.jp/products/</loc></url>
+  <url><loc>https://thoulab.jp/contact/</loc></url>
+  <url><loc>https://thoulab.jp/news/handmade-marche-2027/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

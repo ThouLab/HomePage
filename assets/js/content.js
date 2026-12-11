@@ -123,7 +123,7 @@
       .join('');
 
     // IMPORTANT: make link absolute to site base
-    const href = absPath(`news/post.html?slug=${encodeURIComponent(post.slug)}`);
+    const href = absPath(post.link || `news/post.html?slug=${encodeURIComponent(post.slug)}`);
 
     return `
       <a class="card reveal" href="${href}">
